@@ -61,7 +61,7 @@ async function generate() {
     resultBox.innerHTML = "⏳ Thinking...";
 
     try {
-        const res = await fetch("http://localhost:3000/api/translate", {
+        const res = await fetch("https://ai-english-be.onrender.com/api/translate", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
